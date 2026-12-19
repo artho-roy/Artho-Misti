@@ -239,6 +239,12 @@ const specialDates = [
   date: "02 October 2026",
   description: "A beautiful beginning blessed with love, joy, and the heartfelt wishes of our families."
 },
+ {
+        icon: "🤵👰",
+        title: "Wedding",
+        date: "9 December 2026",
+        description: "Two hearts, one promise, a lifetime of love. ❤️💍"
+    },
 
     // নিচের মতো আরও item যোগ করুন।
     // আগের item-এর closing } এর পরে comma দিতে হবে।
